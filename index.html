@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rotina do Atleta</title>
+  <style>
+    :root{--bg:#0b1220;--card:#111a2e;--muted:#9fb0d0;--txt:#eef3ff;--acc:#4ade80;--acc2:#38bdf8;--warn:#fbbf24}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#08101f,#0b1220 30%,#08101f);color:var(--txt);line-height:1.5}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px} .hero{padding:28px;border:1px solid #20304f;border-radius:20px;background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(74,222,128,.10));box-shadow:0 10px 40px rgba(0,0,0,.25)}
+    h1{margin:0 0 8px;font-size:clamp(28px,4vw,44px)} h2{margin:28px 0 12px;font-size:24px} h3{margin:0 0 10px;font-size:18px;color:#dbeafe}
+    p,li{color:var(--muted)} .badge{display:inline-block;background:#13233f;border:1px solid #24406a;color:#dbeafe;padding:6px 10px;border-radius:999px;margin:6px 8px 0 0;font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px} .card{background:rgba(17,26,46,.92);border:1px solid #20304f;border-radius:18px;padding:18px}
+    .day{border-left:4px solid var(--acc2)} .day.sat{border-left-color:var(--warn)} .day.sun{border-left-color:var(--acc)}
+    table{width:100%;border-collapse:collapse;overflow:hidden;border-radius:14px} th,td{padding:10px;border-bottom:1px solid #20304f;text-align:left;vertical-align:top;font-size:14px} th{color:#cfe3ff;background:#101a30}
+    tr:hover td{background:rgba(255,255,255,.02)} .small{font-size:13px;color:#8ea2c7} .footer{margin:28px 0 8px;text-align:center;color:#8ea2c7;font-size:13px}
+    .warn{color:#fde68a} .ok{color:#86efac} ul{margin:8px 0 0 18px} .section{margin-top:20px}
+    @media print{body{background:#fff;color:#000}.hero,.card{box-shadow:none} .card{break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Rotina Total do Atleta</h1>
+      <p>Plano semanal para treino, alimentação, recuperação e evolução no futsal/futebol.</p>
+      <div>
+        <span class="badge">Idade: 13 anos</span>
+        <span class="badge">Posição: Ala</span>
+        <span class="badge">Objetivo: Se destacar no JERNS</span>
+        <span class="badge">Foco: Olheiros</span>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Regras do plano</h3>
+        <ul>
+          <li>Treinar com qualidade, não só quantidade.</li>
+          <li>Beber água ao longo do dia.</li>
+          <li>Dormir cedo para recuperar.</li>
+          <li>Manter constância e registrar evolução.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Meta da semana</h3>
+        <ul>
+          <li>Melhorar passe e domínio com os dois pés.</li>
+          <li>Aumentar velocidade em espaços curtos.</li>
+          <li>Treinar drible e finalização sob pressão.</li>
+          <li>Chegar forte para os jogos e treinos da escola.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Equipamentos</h3>
+        <ul>
+          <li>Bola.</li>
+          <li>Tênis Lunar Gato.</li>
+          <li>Garrafas PET para cone.</li>
+          <li>Parede livre para treino de passe.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Rotina diária</h2>
+    <div class="grid">
+      <div class="card day">
+        <h3>Segunda a sexta</h3>
+        <table>
+          <thead><tr><th>Horário</th><th>O que fazer</th></tr></thead>
+          <tbody>
+            <tr><td>06:00</td><td>Acordar e beber água.</td></tr>
+            <tr><td>06:05</td><td>Café da manhã: banana, pão com ovo, fruta.</td></tr>
+            <tr><td>06:30</td><td>Treino da manhã, conforme o foco do dia.</td></tr>
+            <tr><td>07:20</td><td>Refeição forte com arroz, frango e legumes.</td></tr>
+            <tr><td>09:00</td><td>Descanso, estudo e recuperação.</td></tr>
+            <tr><td>11:00</td><td>Lanche leve.</td></tr>
+            <tr><td>17:00</td><td>Treino da tarde, mais intenso ou tático.</td></tr>
+            <tr><td>18:00</td><td>Refeição de reposição.</td></tr>
+            <tr><td>19:30</td><td>Treino complementar ou simulação de jogo.</td></tr>
+            <tr><td>20:20</td><td>Jantar.</td></tr>
+            <tr><td>21:30</td><td>Alongamento e relaxamento.</td></tr>
+            <tr><td>21:45</td><td>Dormir.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card day sat">
+        <h3>Sábado</h3>
+        <ul>
+          <li>Manhã leve, com mobilidade e ativação.</li>
+          <li>Antes do jogo: alimentação simples e hidratação.</li>
+          <li>No jogo: foco total, intensidade e liderança.</li>
+          <li>Depois: alongar, comer bem e recuperar.</li>
+        </ul>
+      </div>
+
+      <div class="card day sun">
+        <h3>Domingo</h3>
+        <ul>
+          <li>Descanso total ou atividade leve.</li>
+          <li>Alongamento leve e caminhada opcional.</li>
+          <li>Organizar a semana seguinte.</li>
+          <li>Priorizar sono e recuperação.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Treinos por foco</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Técnica</h3>
+        <ul>
+          <li>Passe na parede: 50 com cada pé.</li>
+          <li>Domínio de bola alto e baixo.</li>
+          <li>Drible com garrafas PET.</li>
+          <li>Condução rápida com bola colada no pé.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Velocidade e agilidade</h3>
+        <ul>
+          <li>Sprints curtos de 20 metros.</li>
+          <li>Mudança de direção.</li>
+          <li>Corrida com arrancada explosiva.</li>
+          <li>Exercícios de pés rápidos.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Finalização</h3>
+        <ul>
+          <li>Chute com os dois pés.</li>
+          <li>Finalização após domínio.</li>
+          <li>Chute em movimento.</li>
+          <li>Treino de precisão nos cantos.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Tático de ala</h3>
+        <ul>
+          <li>Posicionamento na linha lateral.</li>
+          <li>Apoio na defesa e no ataque.</li>
+          <li>Cruzamento em velocidade.</li>
+          <li>Leitura de jogo e tomada de decisão.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Alimentação base</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>Momento</th><th>O que comer</th><th>Objetivo</th></tr></thead>
+        <tbody>
+          <tr><td>Manhã</td><td>Banana, pão com ovo, fruta e água.</td><td>Energia para treinar.</td></tr>
+          <tr><td>Pós-treino</td><td>Arroz, frango, legumes e fruta.</td><td>Recuperação muscular.</td></tr>
+          <tr><td>Tarde</td><td>Iogurte, pão, queijo, atum ou ovo.</td><td>Manter energia estável.</td></tr>
+          <tr><td>Noite</td><td>Jantar completo com proteína, carboidrato e legumes.</td><td>Recuperar para o dia seguinte.</td></tr>
+        </tbody>
+      </table>
+      <p class="small">Evite treinar em jejum e mantenha água perto durante o dia.</p>
+    </div>
+
+    <h2>Checklist semanal</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Marcar todo dia</h3>
+        <ul>
+          <li>Treinei tudo que estava no plano.</li>
+          <li>Bebi água suficiente.</li>
+          <li>Comi bem.</li>
+          <li>Alonguei antes de dormir.</li>
+          <li>Dormi cedo.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Atualização da semana</h3>
+        <ul>
+          <li>Ao fim da semana, trocar exercícios.</li>
+          <li>Aumentar dificuldade aos poucos.</li>
+          <li>Adicionar novos objetivos.</li>
+          <li>Corrigir pontos fracos.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer">Plano pessoal de treino. Atualize a cada semana para manter evolução contínua.</p>
+  </div>
+</body>
+</html>
